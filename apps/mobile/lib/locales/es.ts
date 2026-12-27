@@ -1,8 +1,11 @@
 export const ES_MESSAGES: Record<string, string> = {
+  "New file": "Archivo nuevo",
+  "Changed file": "Archivo modificado",
+  "Files written": "Archivos escritos",
   "What changed": "Qué cambió",
   "Couldn't confirm": "No se pudo confirmar",
   "Not checked": "Sin comprobar",
-  "Reported": "Reportado",
+  Reported: "Reportado",
   "No matches": "Sin resultados",
   "Always ask": "Preguntar siempre",
   "Search tools": "Buscar herramientas",

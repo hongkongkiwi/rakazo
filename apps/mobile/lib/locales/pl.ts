@@ -1,8 +1,11 @@
 export const PL_MESSAGES: Record<string, string> = {
+  "New file": "Nowy plik",
+  "Changed file": "Zmieniony plik",
+  "Files written": "Zapisane pliki",
   "What changed": "Co się zmieniło",
   "Couldn't confirm": "Nie udało się potwierdzić",
   "Not checked": "Nie sprawdzono",
-  "Reported": "Zgłoszono",
+  Reported: "Zgłoszono",
   "No matches": "Brak wyników",
   "Always ask": "Zawsze pytaj",
   "Search tools": "Szukaj narzędzi",

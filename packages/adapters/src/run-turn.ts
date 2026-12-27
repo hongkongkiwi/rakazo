@@ -44,6 +44,7 @@ import {
   clearRoutineBackoff,
   modelAccountRefusal,
 } from "./routine-backoff.js";
+import { buildRunChanges } from "./run-changes.js";
 import type { RunContext, RunState } from "./run-context.js";
 import { persistTurnCheckpoint } from "./run-context.js";
 import { enqueueSteeringContinuation, renewRunLease, requeueComputerRun } from "./run-lifecycle.js";
@@ -851,6 +852,14 @@ export async function completeRun(ctx: RunContext) {
         redactBlocks(completionBlocks, ctx.secrets),
         reply.publishedMidTurnUserMessage || runAllowsSilentEmpty(run.trigger),
       );
+  // The files this turn wrote on its computer. A silent turn stays silent.
+  const changesBlock =
+    !ctx.state.handedOff && blocks.length > 0 && run.trigger !== BACKGROUND_HELPER_TRIGGER
+      ? await buildRunChanges(deps.prisma, runId).catch((error) => {
+          getLogger().error("run file changes", error);
+          return null;
+        })
+      : null;
   // What the turn changed outside the chat, plus any saved file or page that could not be
   // found afterwards. A turn with no reply at all stays silent.
   const outcomeBlock =
@@ -866,7 +875,11 @@ export async function completeRun(ctx: RunContext) {
           return null;
         })
       : null;
-  const replyBlocks = outcomeBlock ? [...blocks, outcomeBlock] : blocks;
+  const replyBlocks = [
+    ...blocks,
+    ...(changesBlock ? [changesBlock] : []),
+    ...(outcomeBlock ? [outcomeBlock] : []),
+  ];
   const text = ctx.state.handedOff
     ? ""
     : redactSecrets(completionNotificationBody(silentReply.assembled, blocks), ctx.secrets);

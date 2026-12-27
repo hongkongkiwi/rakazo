@@ -1,8 +1,11 @@
 export const NL_MESSAGES: Record<string, string> = {
+  "New file": "Nieuw bestand",
+  "Changed file": "Gewijzigd bestand",
+  "Files written": "Geschreven bestanden",
   "What changed": "Wat er is veranderd",
   "Couldn't confirm": "Niet bevestigd",
   "Not checked": "Niet gecontroleerd",
-  "Reported": "Gemeld",
+  Reported: "Gemeld",
   "No matches": "Geen resultaten",
   "Always ask": "Altijd vragen",
   "Search tools": "Tools zoeken",
