@@ -2709,6 +2709,10 @@ msgstr "Het standaardgeheugenbereik bijwerken mislukt"
 msgid "Could not verify computer setup ({failureMessage}). Fix the connection, then check again."
 msgstr "De computerinstallatie kon niet worden geverifieerd ({failureMessage}). Herstel de verbinding en controleer het daarna opnieuw."
 
+#: src/components/OutcomeCard.tsx
+msgid "Couldn't confirm"
+msgstr "Niet bevestigd"
+
 #: src/components/pages/SharePopover.tsx
 msgid "Couldn't copy. Select the link and copy it."
 msgstr "Kopiëren lukte niet. Selecteer de link en kopieer hem."
@@ -4927,6 +4931,10 @@ msgstr "Geen geldige skill"
 msgid "Not added: {0}"
 msgstr "Niet toegevoegd: {0}"
 
+#: src/components/OutcomeCard.tsx
+msgid "Not checked"
+msgstr "Niet gecontroleerd"
+
 #: src/components/McpServerHealthLine.tsx
 msgid "Not checked yet"
 msgstr "Nog niet gecontroleerd"
@@ -5841,6 +5849,10 @@ msgstr "Antwoord geannuleerd"
 #: src/pages/shell/composer.tsx
 msgid "Replying to {0}"
 msgstr "Antwoordt op {0}"
+
+#: src/components/OutcomeCard.tsx
+msgid "Reported"
+msgstr "Gemeld"
 
 #: src/lib/user-error.ts
 msgid "Request a new code"
@@ -7124,6 +7136,10 @@ msgstr "Hiermee wordt de verbinding uit elke space verwijderd."
 msgid "This reset link is invalid or expired"
 msgstr "Deze herstellingslink is ongeldig of verlopen"
 
+#: src/pages/routine-editor/model-settings.tsx
+msgid "This routine uses a model that is not connected. It will fail until you reconnect it."
+msgstr "Deze routine gebruikt een model dat niet is verbonden. De uitvoering mislukt totdat je het opnieuw koppelt."
+
 #: src/pages/shell/message-cards.tsx
 msgid "This server cannot be assigned without a bot."
 msgstr "Deze server kan niet zonder bot worden toegewezen."
@@ -7496,6 +7512,10 @@ msgstr "Gebruik Beveiligde invoer voor wachtwoorden."
 msgid "Use Rakazo credits"
 msgstr "Rakazo-tegoed gebruiken"
 
+#: src/pages/routine-editor/model-settings.tsx
+msgid "Use the bot's model"
+msgstr "Model van de bot gebruiken"
+
 #: src/pages/memory-providers/HonchoSettingsForm.tsx
 msgid "Use up to 512 letters, digits, _ or -."
 msgstr "Gebruik maximaal 512 letters, cijfers, _ of -."
@@ -7651,6 +7671,10 @@ msgstr "En zijn herinneringen?"
 #: src/pages/shell/dialogs.tsx
 msgid "What can this space use?"
 msgstr "Wat kan deze space gebruiken?"
+
+#: src/components/OutcomeCard.tsx
+msgid "What changed"
+msgstr "Wat er is veranderd"
 
 #: src/components/SignupSurvey.tsx
 msgid "What do you most want Rakazo to help with?"
