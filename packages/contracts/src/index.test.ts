@@ -236,6 +236,8 @@ describe("contracts", () => {
     };
     expect(MessageBlock.parse(review)).toEqual(review);
     expect(MessageBlock.safeParse({ ...review, verdict: "maybe" }).success).toBe(false);
+  });
+
   it("accepts a non-empty outcome block and rejects an empty label", () => {
     const entries = [
       {
