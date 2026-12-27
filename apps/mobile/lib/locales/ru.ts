@@ -1,5 +1,9 @@
 export const RU_MESSAGES: Record<string, string> = {
   "Continued on a different model": "Продолжено на другой модели",
+  "What changed": "Что изменилось",
+  "Couldn't confirm": "Не удалось подтвердить",
+  "Not checked": "Не проверено",
+  "Reported": "Сообщено",
   "No matches": "Нет совпадений",
   "Always ask": "Всегда спрашивать",
   "Search tools": "Поиск инструментов",

@@ -2691,6 +2691,10 @@ msgstr "Could not update the default memory scope"
 msgid "Could not verify computer setup ({failureMessage}). Fix the connection, then check again."
 msgstr "Could not verify computer setup ({failureMessage}). Fix the connection, then check again."
 
+#: src/components/OutcomeCard.tsx
+msgid "Couldn't confirm"
+msgstr "Couldn't confirm"
+
 #: src/components/pages/SharePopover.tsx
 msgid "Couldn't copy. Select the link and copy it."
 msgstr "Couldn't copy. Select the link and copy it."
@@ -4900,6 +4904,10 @@ msgstr "Not a valid skill"
 msgid "Not added: {0}"
 msgstr "Not added: {0}"
 
+#: src/components/OutcomeCard.tsx
+msgid "Not checked"
+msgstr "Not checked"
+
 #: src/components/McpServerHealthLine.tsx
 msgid "Not checked yet"
 msgstr "Not checked yet"
@@ -5804,6 +5812,10 @@ msgstr "Reply cancelled"
 #: src/pages/shell/composer.tsx
 msgid "Replying to {0}"
 msgstr "Replying to {0}"
+
+#: src/components/OutcomeCard.tsx
+msgid "Reported"
+msgstr "Reported"
 
 #: src/lib/user-error.ts
 msgid "Request a new code"
@@ -7086,6 +7098,10 @@ msgstr "This removes the connection from every space."
 msgid "This reset link is invalid or expired"
 msgstr "This reset link is invalid or expired"
 
+#: src/pages/routine-editor/model-settings.tsx
+msgid "This routine uses a model that is not connected. It will fail until you reconnect it."
+msgstr "This routine uses a model that is not connected. It will fail until you reconnect it."
+
 #: src/pages/shell/message-cards.tsx
 msgid "This server cannot be assigned without a bot."
 msgstr "This server cannot be assigned without a bot."
@@ -7454,6 +7470,10 @@ msgstr "Use Protected input for passwords."
 msgid "Use Rakazo credits"
 msgstr "Use Rakazo credits"
 
+#: src/pages/routine-editor/model-settings.tsx
+msgid "Use the bot's model"
+msgstr "Use the bot's model"
+
 #: src/pages/memory-providers/HonchoSettingsForm.tsx
 msgid "Use up to 512 letters, digits, _ or -."
 msgstr "Use up to 512 letters, digits, _ or -."
@@ -7609,6 +7629,10 @@ msgstr "What about its memories?"
 #: src/pages/shell/dialogs.tsx
 msgid "What can this space use?"
 msgstr "What can this space use?"
+
+#: src/components/OutcomeCard.tsx
+msgid "What changed"
+msgstr "What changed"
 
 #: src/components/SignupSurvey.tsx
 msgid "What do you most want Rakazo to help with?"

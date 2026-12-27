@@ -1,5 +1,9 @@
 export const ES_MESSAGES: Record<string, string> = {
   "Continued on a different model": "Continuado en otro modelo",
+  "What changed": "Qué cambió",
+  "Couldn't confirm": "No se pudo confirmar",
+  "Not checked": "Sin comprobar",
+  "Reported": "Reportado",
   "No matches": "Sin resultados",
   "Always ask": "Preguntar siempre",
   "Search tools": "Buscar herramientas",

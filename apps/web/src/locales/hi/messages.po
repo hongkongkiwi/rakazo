@@ -2691,6 +2691,10 @@ msgstr "डिफ़ॉल्ट मेमोरी स्कोप अपडे
 msgid "Could not verify computer setup ({failureMessage}). Fix the connection, then check again."
 msgstr "कंप्यूटर सेटअप की जांच नहीं हो सकी ({failureMessage})। कनेक्शन ठीक करें, फिर से जांचें।"
 
+#: src/components/OutcomeCard.tsx
+msgid "Couldn't confirm"
+msgstr "पुष्टि नहीं हो सकी"
+
 #: src/components/pages/SharePopover.tsx
 msgid "Couldn't copy. Select the link and copy it."
 msgstr "कॉपी नहीं हो सका। लिंक चुनें और उसे कॉपी करें।"
@@ -4900,6 +4904,10 @@ msgstr "मान्य स्किल नहीं"
 msgid "Not added: {0}"
 msgstr "नहीं जोड़े गए: {0}"
 
+#: src/components/OutcomeCard.tsx
+msgid "Not checked"
+msgstr "जाँच नहीं की गई"
+
 #: src/components/McpServerHealthLine.tsx
 msgid "Not checked yet"
 msgstr "अभी तक जाँच नहीं हुई"
@@ -5804,6 +5812,10 @@ msgstr "जवाब रद्द किया गया"
 #: src/pages/shell/composer.tsx
 msgid "Replying to {0}"
 msgstr "{0} को जवाब दे रहे हैं"
+
+#: src/components/OutcomeCard.tsx
+msgid "Reported"
+msgstr "रिपोर्ट किया गया"
 
 #: src/lib/user-error.ts
 msgid "Request a new code"
@@ -7086,6 +7098,10 @@ msgstr "इससे कनेक्शन हर स्पेस से हट 
 msgid "This reset link is invalid or expired"
 msgstr "यह रीसेट लिंक अमान्य है या इसकी समय-सीमा समाप्त हो गई है"
 
+#: src/pages/routine-editor/model-settings.tsx
+msgid "This routine uses a model that is not connected. It will fail until you reconnect it."
+msgstr "यह रूटीन ऐसे मॉडल का उपयोग करता है जो कनेक्ट नहीं है। जब तक आप इसे फिर से कनेक्ट नहीं करते, यह विफल रहेगा।"
+
 #: src/pages/shell/message-cards.tsx
 msgid "This server cannot be assigned without a bot."
 msgstr "बॉट के बिना यह सर्वर असाइन नहीं किया जा सकता।"
@@ -7454,6 +7470,10 @@ msgstr "पासवर्ड के लिए सुरक्षित इन�
 msgid "Use Rakazo credits"
 msgstr "Rakazo क्रेडिट उपयोग करें"
 
+#: src/pages/routine-editor/model-settings.tsx
+msgid "Use the bot's model"
+msgstr "बॉट के मॉडल का उपयोग करें"
+
 #: src/pages/memory-providers/HonchoSettingsForm.tsx
 msgid "Use up to 512 letters, digits, _ or -."
 msgstr "अधिकतम 512 अक्षर, अंक, _ या - उपयोग करें।"
@@ -7609,6 +7629,10 @@ msgstr "इसकी मेमोरी का क्या करें?"
 #: src/pages/shell/dialogs.tsx
 msgid "What can this space use?"
 msgstr "यह स्पेस क्या उपयोग कर सकता है?"
+
+#: src/components/OutcomeCard.tsx
+msgid "What changed"
+msgstr "क्या बदला"
 
 #: src/components/SignupSurvey.tsx
 msgid "What do you most want Rakazo to help with?"
