@@ -1,8 +1,9 @@
 export const NL_MESSAGES: Record<string, string> = {
+  "Continued on a different model": "Voortgezet op een ander model",
   "What changed": "Wat er is veranderd",
   "Couldn't confirm": "Niet bevestigd",
   "Not checked": "Niet gecontroleerd",
-  "Reported": "Gemeld",
+  Reported: "Gemeld",
   "No matches": "Geen resultaten",
   "Always ask": "Altijd vragen",
   "Search tools": "Tools zoeken",

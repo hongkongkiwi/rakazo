@@ -866,7 +866,20 @@ export async function completeRun(ctx: RunContext) {
           return null;
         })
       : null;
-  const replyBlocks = outcomeBlock ? [...blocks, outcomeBlock] : blocks;
+  // A resumed turn says which model continued it, so the change is visible in the thread.
+  const replyBlocks = [
+    ...(ctx.state.modelSwitched && blocks.length > 0
+      ? [
+          {
+            kind: "meta" as const,
+            text: "Continued on a different model",
+            code: "model_switch" as const,
+          },
+        ]
+      : []),
+    ...blocks,
+    ...(outcomeBlock ? [outcomeBlock] : []),
+  ];
   const text = ctx.state.handedOff
     ? ""
     : redactSecrets(completionNotificationBody(silentReply.assembled, blocks), ctx.secrets);
