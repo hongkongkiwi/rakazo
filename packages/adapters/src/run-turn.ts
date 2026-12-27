@@ -109,6 +109,7 @@ import {
   STEERING_RESETS_MAX_PER_RUN,
   USER_PROGRESS_MESSAGE_MAX_LENGTH,
 } from "./user-progress.js";
+import { buildOutcomeBlock } from "./work-outcome.js";
 
 type RuntimeEvent<T extends AgentRuntimeEvent["type"]> = Extract<AgentRuntimeEvent, { type: T }>;
 
@@ -859,7 +860,26 @@ export async function completeRun(ctx: RunContext) {
           return null;
         })
       : null;
-  const replyBlocks = changesBlock ? [...blocks, changesBlock] : blocks;
+  // What the turn changed outside the chat, plus any saved file or page that could not be
+  // found afterwards. A turn with no reply at all stays silent.
+  const outcomeBlock =
+    !ctx.state.handedOff && blocks.length > 0 && run.trigger !== BACKGROUND_HELPER_TRIGGER
+      ? await buildOutcomeBlock(deps, {
+          runId,
+          spaceId: run.spaceId,
+          botId: bot.id,
+          userId: run.userId,
+          secrets: ctx.secrets,
+        }).catch((error) => {
+          getLogger().error("work outcome receipt", error);
+          return null;
+        })
+      : null;
+  const replyBlocks = [
+    ...blocks,
+    ...(changesBlock ? [changesBlock] : []),
+    ...(outcomeBlock ? [outcomeBlock] : []),
+  ];
   const text = ctx.state.handedOff
     ? ""
     : redactSecrets(completionNotificationBody(silentReply.assembled, blocks), ctx.secrets);
