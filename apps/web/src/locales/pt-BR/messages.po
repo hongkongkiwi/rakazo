@@ -2699,6 +2699,10 @@ msgstr "Não foi possível atualizar o escopo de memória padrão"
 msgid "Could not verify computer setup ({failureMessage}). Fix the connection, then check again."
 msgstr "Não foi possível verificar a configuração dos computadores ({failureMessage}). Corrija a conexão e verifique novamente."
 
+#: src/components/OutcomeCard.tsx
+msgid "Couldn't confirm"
+msgstr "Não foi possível confirmar"
+
 #: src/components/pages/SharePopover.tsx
 msgid "Couldn't copy. Select the link and copy it."
 msgstr "Não foi possível copiar. Selecione o link e copie."
@@ -4908,6 +4912,10 @@ msgstr "Não é uma habilidade válida"
 msgid "Not added: {0}"
 msgstr "Não adicionadas: {0}"
 
+#: src/components/OutcomeCard.tsx
+msgid "Not checked"
+msgstr "Não verificado"
+
 #: src/components/McpServerHealthLine.tsx
 msgid "Not checked yet"
 msgstr "Ainda não verificado"
@@ -5816,6 +5824,10 @@ msgstr "Resposta cancelada"
 #: src/pages/shell/composer.tsx
 msgid "Replying to {0}"
 msgstr "Respondendo a {0}"
+
+#: src/components/OutcomeCard.tsx
+msgid "Reported"
+msgstr "Reportado"
 
 #: src/lib/user-error.ts
 msgid "Request a new code"
@@ -7106,6 +7118,10 @@ msgstr "Isso remove a conexão de todos os espaços."
 msgid "This reset link is invalid or expired"
 msgstr "Este link de redefinição é inválido ou expirou"
 
+#: src/pages/routine-editor/model-settings.tsx
+msgid "This routine uses a model that is not connected. It will fail until you reconnect it."
+msgstr "Esta rotina usa um modelo que não está conectado. Ela falhará até você reconectá-lo."
+
 #: src/pages/shell/message-cards.tsx
 msgid "This server cannot be assigned without a bot."
 msgstr "Este servidor não pode ser atribuído sem um bot."
@@ -7478,6 +7494,10 @@ msgstr "Use a Entrada protegida para senhas."
 msgid "Use Rakazo credits"
 msgstr "Usar créditos do Rakazo"
 
+#: src/pages/routine-editor/model-settings.tsx
+msgid "Use the bot's model"
+msgstr "Usar o modelo do bot"
+
 #: src/pages/memory-providers/HonchoSettingsForm.tsx
 msgid "Use up to 512 letters, digits, _ or -."
 msgstr "Use até 512 letras, dígitos, _ ou -."
@@ -7633,6 +7653,10 @@ msgstr "E suas memórias?"
 #: src/pages/shell/dialogs.tsx
 msgid "What can this space use?"
 msgstr "O que este espaço pode usar?"
+
+#: src/components/OutcomeCard.tsx
+msgid "What changed"
+msgstr "O que mudou"
 
 #: src/components/SignupSurvey.tsx
 msgid "What do you most want Rakazo to help with?"

@@ -2699,6 +2699,10 @@ msgstr "Varsayılan hafıza kapsamı güncellenemedi"
 msgid "Could not verify computer setup ({failureMessage}). Fix the connection, then check again."
 msgstr "Bilgisayar kurulumu doğrulanamadı ({failureMessage}). Bağlantıyı düzeltip tekrar kontrol et."
 
+#: src/components/OutcomeCard.tsx
+msgid "Couldn't confirm"
+msgstr "Doğrulanamadı"
+
 #: src/components/pages/SharePopover.tsx
 msgid "Couldn't copy. Select the link and copy it."
 msgstr "Kopyalanamadı. Bağlantıyı seçip kopyalayın."
@@ -4908,6 +4912,10 @@ msgstr "Geçerli bir beceri değil"
 msgid "Not added: {0}"
 msgstr "Eklenmedi: {0}"
 
+#: src/components/OutcomeCard.tsx
+msgid "Not checked"
+msgstr "Kontrol edilmedi"
+
 #: src/components/McpServerHealthLine.tsx
 msgid "Not checked yet"
 msgstr "Henüz kontrol edilmedi"
@@ -5816,6 +5824,10 @@ msgstr "Yanıt iptal edildi"
 #: src/pages/shell/composer.tsx
 msgid "Replying to {0}"
 msgstr "{0} kişisine yanıt veriliyor"
+
+#: src/components/OutcomeCard.tsx
+msgid "Reported"
+msgstr "Bildirildi"
 
 #: src/lib/user-error.ts
 msgid "Request a new code"
@@ -7106,6 +7118,10 @@ msgstr "Bu, bağlantıyı her alandan kaldırır."
 msgid "This reset link is invalid or expired"
 msgstr "Bu sıfırlama bağlantısı geçersiz veya süresi dolmuş"
 
+#: src/pages/routine-editor/model-settings.tsx
+msgid "This routine uses a model that is not connected. It will fail until you reconnect it."
+msgstr "Bu rutin bağlı olmayan bir model kullanıyor. Yeniden bağlayana kadar başarısız olacak."
+
 #: src/pages/shell/message-cards.tsx
 msgid "This server cannot be assigned without a bot."
 msgstr "Bu sunucu bir bot olmadan atanamaz."
@@ -7478,6 +7494,10 @@ msgstr "Parolalar için Korumalı giriş'i kullan."
 msgid "Use Rakazo credits"
 msgstr "Rakazo kredilerini kullan"
 
+#: src/pages/routine-editor/model-settings.tsx
+msgid "Use the bot's model"
+msgstr "Botun modelini kullan"
+
 #: src/pages/memory-providers/HonchoSettingsForm.tsx
 msgid "Use up to 512 letters, digits, _ or -."
 msgstr "En fazla 512 harf, rakam, _ veya - kullan."
@@ -7633,6 +7653,10 @@ msgstr "Hafızası ne olsun?"
 #: src/pages/shell/dialogs.tsx
 msgid "What can this space use?"
 msgstr "Bu alan neleri kullanabilir?"
+
+#: src/components/OutcomeCard.tsx
+msgid "What changed"
+msgstr "Neler değişti"
 
 #: src/components/SignupSurvey.tsx
 msgid "What do you most want Rakazo to help with?"

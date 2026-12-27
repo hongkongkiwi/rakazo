@@ -17,6 +17,7 @@ import { AskCard } from "../../components/AskCard";
 import { CollaborationMarker } from "../../components/ai/CollaborationMarker";
 import { CloudAgentCard } from "../../components/CloudAgentCard";
 import { McpAppCard } from "../../components/McpAppCard";
+import { OutcomeCard } from "../../components/OutcomeCard";
 import { PageBlockCard } from "../../components/pages/PageBlockCard";
 import { ReviewCard } from "../../components/ReviewCard";
 import { SubagentCard } from "../../components/SubagentCard";
@@ -425,6 +426,13 @@ export const MessageView = memo(function MessageView({
             return (
               <div key={i} className="flex justify-start">
                 <ReviewCard block={block} />
+              </div>
+            );
+          }
+          if (block.kind === "outcome") {
+            return (
+              <div key={i} className="flex justify-start">
+                <OutcomeCard block={block} />
               </div>
             );
           }

@@ -2700,6 +2700,10 @@ msgstr "無法更新預設記憶範圍"
 msgid "Could not verify computer setup ({failureMessage}). Fix the connection, then check again."
 msgstr "無法驗證電腦設定（{failureMessage}）。請修復連線後再次檢查。"
 
+#: src/components/OutcomeCard.tsx
+msgid "Couldn't confirm"
+msgstr "無法確認"
+
 #: src/components/pages/SharePopover.tsx
 msgid "Couldn't copy. Select the link and copy it."
 msgstr "無法複製。請選取連結後複製。"
@@ -4909,6 +4913,10 @@ msgstr "不是有效的技能"
 msgid "Not added: {0}"
 msgstr "未新增：{0}"
 
+#: src/components/OutcomeCard.tsx
+msgid "Not checked"
+msgstr "未檢查"
+
 #: src/components/McpServerHealthLine.tsx
 msgid "Not checked yet"
 msgstr "尚未檢查"
@@ -5817,6 +5825,10 @@ msgstr "已取消回覆"
 #: src/pages/shell/composer.tsx
 msgid "Replying to {0}"
 msgstr "正在回覆 {0}"
+
+#: src/components/OutcomeCard.tsx
+msgid "Reported"
+msgstr "已回報"
 
 #: src/lib/user-error.ts
 msgid "Request a new code"
@@ -7107,6 +7119,10 @@ msgstr "這將從每個空間移除該連線。"
 msgid "This reset link is invalid or expired"
 msgstr "此重設連結無效或已過期"
 
+#: src/pages/routine-editor/model-settings.tsx
+msgid "This routine uses a model that is not connected. It will fail until you reconnect it."
+msgstr "此例行任務使用的模型未連線。重新連線前將無法執行。"
+
 #: src/pages/shell/message-cards.tsx
 msgid "This server cannot be assigned without a bot."
 msgstr "沒有機器人就無法分配此伺服器。"
@@ -7479,6 +7495,10 @@ msgstr "輸入密碼時，請使用受保護的輸入。"
 msgid "Use Rakazo credits"
 msgstr "使用 Rakazo 額度"
 
+#: src/pages/routine-editor/model-settings.tsx
+msgid "Use the bot's model"
+msgstr "使用機器人的模型"
+
 #: src/pages/memory-providers/HonchoSettingsForm.tsx
 msgid "Use up to 512 letters, digits, _ or -."
 msgstr "最多可使用 512 個英文字母、數字、_ 或 -。"
@@ -7634,6 +7654,10 @@ msgstr "它的記憶怎麼處理？"
 #: src/pages/shell/dialogs.tsx
 msgid "What can this space use?"
 msgstr "此空間可以使用什麼？"
+
+#: src/components/OutcomeCard.tsx
+msgid "What changed"
+msgstr "變更內容"
 
 #: src/components/SignupSurvey.tsx
 msgid "What do you most want Rakazo to help with?"
